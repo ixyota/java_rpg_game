@@ -1,0 +1,30 @@
+# ===== IntelliJ IDEA =====
+.idea/
+*.iml
+
+# ===== VS Code =====
+.vscode/
+
+# ===== Build / Compiled files =====
+out/
+bin/
+target/
+build/
+
+# ===== Java compiled files =====
+*.class
+
+# ===== Logs =====
+*.log
+
+# ===== OS files =====
+.DS_Store
+Thumbs.db
+
+# ===== Temporary / cache =====
+*.tmp
+*.swp
+*.bak
+
+# ===== Python (если 1.py нужен — УБЕРИ эту строку) =====
+__pycache__/
